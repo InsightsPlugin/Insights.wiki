@@ -1,5 +1,5 @@
 # config.yml
-This file is the main configuration file of Insights.
+This file is the main configuration file of Insights v6.
 This file will be automatically kept up to date.
 The config exists of the following settings:
 
