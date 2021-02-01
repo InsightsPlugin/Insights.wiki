@@ -3,6 +3,13 @@ This file is the main configuration file of Insights v6.
 This file will be automatically kept up to date.
 The config exists of the following settings:
 
+## settings.concurrent-scan-threads
+**Description:** This setting configures the amount of threads Insights will use for scanning. A value of `-1` means all threads will be used.
+<br>
+**Values:** Integer
+<br>
+**Default:** `-1`
+
 ## settings.notification-type
 **Description:** This setting configures the notification type of Insights when displaying limits, or when displaying progress of a scan. When BOSSBAR is not a valid type (1.8 servers) Insights will use `ACTIONBAR` by default.
 <br>
