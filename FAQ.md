@@ -1,1 +1,1 @@
-No FAQ as of launch of v6!
+No FAQ yet as of launch of v6!
