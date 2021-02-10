@@ -22,7 +22,7 @@ The config exists of the following settings:
 <br>
 **Values:** Integer
 <br>
-**Default:** `2`
+**Default:** `4`
 
 ## settings.scans.info-interval-millis
 **Description:** Configures the interval of broadcasting progress to the user (through bossbar/actionbar).
