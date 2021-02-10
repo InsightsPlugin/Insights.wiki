@@ -1,1 +1,1 @@
-Welcome to the Insights wiki! This Wiki will be the main documentation for Insights v6, which is currently under development! For v5 questions, please hop onto my Discord: https://discord.gg/WJGvzue
+Welcome to the Insights wiki! This Wiki contains most of the information for the configuration of Insights v6, however, if you still have any questions don't hesitate to join the support Discord and ask a question in there: https://discord.gg/WJGvzue
