@@ -151,27 +151,3 @@ The config exists of the following settings:
 
 
 ***
-
-
-## settings.worldedit-integration.enabled
-**Description:** This setting configures the hook into WorldEdit, which allows Insights to block (or replace!) limited blocks when players are performing WorldEdit actions.
-<br>
-**Values:** Boolean
-<br>
-**Default:** `true`
-
-## settings.worldedit-integration.type
-**Description:** This setting configures what action Insights should do when it encounters a limited block in a WorldEdit action. When set to `REPLACEMENT`, Insights will use the **settings.worldedit-integration.replacement-block** as replacement for the limited block. When set to `UNCHANGED`, Insights will let WorldEdit not perform any action on the block, which means, that any block which was present at the location will be left untouched.
-<br>
-**Values:** `REPLACEMENT`, `UNCHANGED`
-<br>
-**Default:** `REPLACEMENT`
-
-## settings.worldedit-integration.replacement-block
-**Description:** When **settings.worldedit-integration.type** is set to `REPLACEMENT`, this block will be used to replace a limited block for the user performing the specified action.
-<br>
-**Values:** Block ([Materials 1.8-1.12](https://papermc.io/javadocs/paper/1.12/org/bukkit/Material.html) or [Materials 1.13+](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html))
-<br>
-**Default:** `BEDROCK`
-
-***
