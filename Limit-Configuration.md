@@ -33,13 +33,10 @@ limit:
       addons:
         - "<ADDON>"
         - ...
-    worldedit: <WORLDEDIT_INTEGRATED>
 ```
 `<WORLD>`: The name of a world this limit should be applied upon (can be either a blacklist or a whitelist depending on the `whitelist: boolean` setting).
 <br>
 `<ADDON>`: The name of an addon this limit should be applied upon (can be either a blacklist or a whitelist depending on the `whitelist: boolean` setting).
-<br>
-`<WORLDEDIT_INTEGRATED>`: `true`/`false`, whether or not this limit should be blocked through worldedit (a hard limit, players will not be able to place these blocks using worldedit). The settings how to handle the worldedit integration can be configured in [config.yml](https://github.com/InsightsPlugin/Insights/wiki/config.yml)
 
 ## Group Limit
 For group limits, the following extra nodes exist:
