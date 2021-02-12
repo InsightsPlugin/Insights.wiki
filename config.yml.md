@@ -1,7 +1,42 @@
 # config.yml
 This file is the main configuration file of Insights v6.
-This file will be automatically kept up to date.
-The config exists of the following settings:
+The configfile will be automatically kept up to date, so you don't have to worry about manually updating config entries.
+
+The default configuration:
+```yaml
+settings:
+  scans:
+    concurrent-threads: -1
+    iteration-interval-ticks: 1
+    chunks-per-iteration: 4
+    info-interval-millis: 50
+  chunk-scan-mode: "MODIFICATION"
+  notification:
+    type: "BOSSBAR"
+    bossbar:
+      color: "BLUE"
+      style: "SEGMENTED_10"
+      flags: []
+      duration-ticks: 60
+    actionbar:
+      segments: 50
+      progress-sequence: "|"
+      done-color: "&a"
+      total-color: "&8"
+      separator: " "
+  spigot:
+    entity-tracker-interval-ticks: 10
+  apply-piston-limits: true
+  disabled-listeners:
+    - "BlockFromToEvent"
+    - "FluidLevelChangeEvent"
+    - "SpongeAbsorbEvent"
+    - "LeavesDecayEvent"
+```
+
+
+***
+
 
 ## settings.scans.concurrent-threads
 **Description:** This setting configures the amount of threads Insights will use for scanning. A value of `-1` means all threads will be used.
