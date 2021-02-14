@@ -18,3 +18,4 @@ Insights features the following in-game commands:
 # Permissions
 Next to the command and limit permissions (can be configured per limit in their [yaml file](https://github.com/InsightsPlugin/Insights/wiki/Limit-Configuration)), Insights has the following permissions:
 * **insights.update** - Allows the player to see updates from Insights
+* **insights.notifications** - Allows the player to see the live actionbar/bossbar when placing down blocks/entities
