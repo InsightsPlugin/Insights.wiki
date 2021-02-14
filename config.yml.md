@@ -5,6 +5,9 @@ The configfile will be automatically kept up to date, so you don't have to worry
 The default configuration:
 ```yaml
 settings:
+  update-checker:
+    enabled: true
+    interval-seconds: 10800
   scans:
     concurrent-threads: -1
     iteration-interval-ticks: 1
@@ -33,6 +36,23 @@ settings:
     - "SpongeAbsorbEvent"
     - "LeavesDecayEvent"
 ```
+
+
+***
+
+## settings.update-checker.enabled
+**Description:** Whether or not the periodically update checker should be enabled.
+<br>
+**Values:** Boolean
+<br>
+**Default:** `true`
+
+## settings.update-checker.interval-seconds
+**Description:** Configures how many seconds must be in between update checks.
+<br>
+**Values:** Integer
+<br>
+**Default:** `10800` (3 hours)
 
 
 ***
