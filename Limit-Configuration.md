@@ -34,9 +34,9 @@ limit:
         - "<ADDON>"
         - ...
 ```
-`<WORLD>`: The name of a world this limit should be applied upon (can be either a blacklist or a whitelist depending on the `whitelist: boolean` setting).
+`<WORLD>`: The name of a world this limit should be applied upon (can be either a blacklist or a whitelist depending on the `whitelist: boolean` setting). <br>**Note:** The name of the world must match exactly!
 <br>
-`<ADDON>`: The name of an addon this limit should be applied upon (can be either a blacklist or a whitelist depending on the `whitelist: boolean` setting).
+`<ADDON>`: The name of an addon this limit should be applied upon (can be either a blacklist or a whitelist depending on the `whitelist: boolean` setting). <br>**Note:** The name of the addon must match exactly!
 
 ## Group Limit
 For group limits, the following extra nodes exist:
