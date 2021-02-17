@@ -91,7 +91,7 @@ settings:
 
 
 ## settings.chunk-scan-mode
-**Description:** Determines the scanning mode of Insights. The `ALWAYS` option means Insights will always scan chunks around the player. Insights will scan a 1 chunk radius around a player, as the player roams around. **Note:** This operation is very expensive if you have a lot of players (especially players with fly mode). The `MODIFICATION` is better for most servers: this will force Insights to only scan chunks when the player modifies a chunk.
+**Description:** Determines the scanning mode of Insights. The `ALWAYS` option means Insights will always scan chunks around the player. Insights will scan a 1 chunk radius around a player, as the player roams around. <br>**Note:** This operation is very expensive if you have a lot of players (especially players with fly mode). The `MODIFICATION` is better for most servers: this will force Insights to only scan chunks when the player modifies a chunk. <br>**Note 2:** Toggling this option requires you to restart your server!
 <br>
 **Values:** `ALWAYS`, `MODIFICATION`
 <br>
