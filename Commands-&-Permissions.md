@@ -2,7 +2,7 @@
 Insights features the following in-game commands:
 * **/insights**
   * reload **[** insights.reload **]** - Reloads the configurations & limits​
-* **/scan <radius>**
+* **/scan \<radius\>**
   * all **[** insights.scan.all **]** - Scans everything for the defined chunk radius and reports the results.
   * custom <materials...> **[** insights.scan.custom **]** - Scans the defined chunk radius for a custom materials query.
   * tile **[** insights.scan.tile **]** - Scans the defined chunk radius for tiles.​
