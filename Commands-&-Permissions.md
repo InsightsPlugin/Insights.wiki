@@ -5,15 +5,24 @@ Insights features the following in-game commands:
 * **/scan \<radius\>**
   * all **[** insights.scan.all **]** - Scans everything for the defined chunk radius and reports the results.
   * custom <materials...> **[** insights.scan.custom **]** - Scans the defined chunk radius for a custom materials query.
+  * entity **[** insights.scan.entity **]** - Scans the defined chunk radius for entities.
   * tile **[** insights.scan.tile **]** - Scans the defined chunk radius for tiles.​
 * **/scanworld**
-  * all **[** insights.scanworld.all **]** - Scans the whole loaded world and reports all block distributions.
-  * custom <materials...> **[** insights.scanworld.custom **]** - Scans the whole loaded world for a custom materials query.
-  * tile **[** insights.scanworld.tile **]** - Scans the whole loaded world for tiles.​
+  * all **[** insights.scanworld.all **]** - Scans all loaded chunks in the world and reports all block distributions.
+  * custom <materials...> **[** insights.scanworld.custom **]** - Scans all loaded chunks in the world for a custom materials query.
+  * entity **[** insights.scanworld.entity **]** - Scans all loaded chunks in the world for entities.
+  * tile **[** insights.scanworld.tile **]** - Scans all loaded chunks in the world for tiles.​
 * **/scanregion**
   * all **[** insights.scanregion.all **]** - Scans the region at your current location and reports all block distributions.
   * custom <materials...> **[** insights.scanregion.custom **]** - Scans the region at your current location for a custom materials query.
+  * entity **[** insights.scanregion.entity **]** - Scans the region at your current location for entities.
   * tile **[** insights.scanregion.tile **]** - Scans the region at your current location for tiles.​
+* **/scancache**
+  * all **[** insights.scancache.all **]** - Scans the cached region/chunk at your current location and reports all block distributions.
+  * clear **[** insights.scancache.custom **]** - Clears the cache at your current location.
+  * custom <materials...> **[** insights.scancache.custom **]** - Scans the cached region/chunk at your current location for a custom materials query.
+  * entity **[** insights.scancache.entity **]** - Scans the cached region/chunk at your current location for entities.
+  * tile **[** insights.scancache.tile **]** - Scans the cached region/chunk at your current location for tiles.​
 
 # Permissions
 Next to the command and limit permissions (can be configured per limit in their [yaml file](https://github.com/InsightsPlugin/Insights/wiki/Limit-Configuration)), Insights has the following permissions:
