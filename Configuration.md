@@ -93,11 +93,13 @@ settings:
 
 
 ## settings.chunk-scans.mode
-**Description:** Determines the scanning mode of Insights. When `ALWAYS` is used, Insights will scan loaded chunks around the player on a given tick interval. Insights will only scan loaded chunks, and will never load chunks with this method. This makes it extremely fast and results in minimal impact of Insights onto your players in contrast to the `MODIFICATION` scan mode, which will block the first block placement(s) and until the chunk is scanned (scanning is triggered when a modification is made). <br>**Note:** Although `ALWAYS` may sound as an expensive task to do, it is in fact not, as loaded chunks are scanned 100% asynchronously. <br>**Note 2:** Toggling this option requires you to restart your server!
+**Description:** Determines the scanning mode of Insights. When `ALWAYS` is used, Insights will scan loaded chunks around the player on a given tick interval. Insights will only scan loaded chunks, and will never load chunks with this method. This makes it extremely fast and results in minimal impact of Insights onto your players in contrast to the `MODIFICATION` scan mode, which will block the first block placement(s) and until the chunk is scanned (scanning is triggered when a modification is made).
 <br>
 **Values:** `ALWAYS`, `MODIFICATION`
 <br>
 **Default:** `ALWAYS`
+<br>
+**Note:** Although `ALWAYS` may sound as an expensive task to do, it is in fact not, as loaded chunks are scanned 100% asynchronously.
 
 ## settings.chunk-scans.player-tracker-interval-ticks
 **Description:** The interval in ticks for the task which is used when the scan mode is set to `ALWAYS`. Higher values mean less iterations over all, but may result in delays until chunks are scanned when a player enters them.
