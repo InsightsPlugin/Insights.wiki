@@ -209,7 +209,7 @@ settings:
 ## settings.disabled-listeners
 **Description:** This setting allows you to disable arbitrary cache listeners from Insights, ie to prevent lag on very heavily called events. An example of this is to disable fluids, as these events may be called hundreds of times per second on busy servers.
 <br>
-**List Values:** `BlockBurnEvent`, `BlockDispenseEvent`, `BlockExplodeEvent`, `BlockFadeEvent`, `BlockFromToEvent`, `FluidLevelChangeEvent`, `BlockGrowEvent`, `BlockIgniteEvent`, `BlockPistonExtendEvent`, `BlockPistonRetractEvent`, `BlockSpreadEvent`, `EntityBlockFormEvent`, `LeavesDecayEvent`, `SpongeAbsorbEvent`, ``
+**List Values:** `BlockBurnEvent`, `BlockDispenseEvent`, `BlockExplodeEvent`, `BlockFadeEvent`, `BlockFromToEvent`, `FluidLevelChangeEvent`, `BlockGrowEvent`, `BlockIgniteEvent`, `BlockPistonExtendEvent`, `BlockPistonRetractEvent`, `BlockSpreadEvent`, `EntityBlockFormEvent`, `LeavesDecayEvent`, `SpongeAbsorbEvent`
 <br>
 **Default:** [`BlockFromToEvent`, `FluidLevelChangeEvent`, `SpongeAbsorbEvent`, `LeavesDecayEvent`]
 
