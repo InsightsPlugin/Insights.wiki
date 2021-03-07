@@ -62,7 +62,7 @@ limit:
 <br>
 `<MATERIAL>`: Must be one of the many [Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 <br>
-`<ENTITY_TYPE>`: Must be one of the following static entities: `ITEM_FRAME`, `PAINTING`, `ARMOR_STAND`, `END_CRYSTAL`. Other entities are not supported by Insights.
+`<ENTITY_TYPE>`: Must be one of the following static entities: `ITEM_FRAME`, `PAINTING`, `ARMOR_STAND`, `ENDER_CRYSTAL`. Other entities are not supported by Insights.
 
 ## Permission Limit
 For permission limits, the following extra nodes exist:
