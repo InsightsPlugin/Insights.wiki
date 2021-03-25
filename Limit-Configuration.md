@@ -89,10 +89,15 @@ limit:
   ...
   name: "<NAME>"
   limit: <LIMIT_COUNT>
+  excluded-materials:
+    - "<MATERIAL>"
+    - ...
 ```
 `<NAME>`: This is the name for the limit which will be displayed to the user when they reached the limit, "You have reached 100x <NAME>"
 <br>
 `<LIMIT_COUNT>`: The maximum count allowed for this particular limit.
+<br>
+`<MATERIAL>`: Must be one of the many [Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 
 ## Examples
 ### Tile Limit
