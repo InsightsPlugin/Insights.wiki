@@ -99,7 +99,7 @@ settings:
 <br>
 **Default:** `ALWAYS`
 <br>
-**Note:** Although `ALWAYS` may sound as an expensive task to do, it is in fact not, as loaded chunks are scanned 100% asynchronously.
+**Note:** Although `ALWAYS` may sound as an expensive task to do, it is in fact not, as chunks are scanned 100% asynchronously.
 
 ## settings.chunk-scans.player-tracker-interval-ticks
 **Description:** The interval in ticks for the task which is used when the scan mode is set to `ALWAYS`. Higher values mean less iterations over all, but may result in delays until chunks are scanned when a player enters them.
