@@ -79,7 +79,7 @@ settings:
 <br>
 **Values:** Integer
 <br>
-**Default:** `4`
+**Default:** `256`
 
 ## settings.scans.info-interval-millis
 **Description:** Configures the interval of broadcasting progress to the user (through bossbar/actionbar).
