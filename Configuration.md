@@ -86,7 +86,7 @@ settings:
 <br>
 **Values:** Integer (milliseconds)
 <br>
-**Default:** `50`
+**Default:** `100`
 
 
 ***
