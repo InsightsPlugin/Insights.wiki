@@ -11,8 +11,8 @@ settings:
   scans:
     concurrent-threads: -1
     iteration-interval-ticks: 1
-    chunks-per-iteration: 4
-    info-interval-millis: 50
+    chunks-per-iteration: 256
+    info-interval-millis: 100
   chunk-scans:
     mode: "ALWAYS"
     player-tracker-interval-ticks: 5
