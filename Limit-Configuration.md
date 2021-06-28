@@ -33,10 +33,13 @@ limit:
       addons:
         - "<ADDON>"
         - ...
+    disallow-placement-outside-region: <DISALLOW_OUTSIDE_REGIONS>
 ```
 `<WORLD>`: The name of a world this limit should be applied upon (can be either a blacklist or a whitelist depending on the `whitelist: boolean` setting). <br>**Note:** The name of the world must match exactly!
 <br>
 `<ADDON>`: The name of an addon this limit should be applied upon (can be either a blacklist or a whitelist depending on the `whitelist: boolean` setting). <br>**Note:** The name of the addon must match exactly!
+<br>
+`<DISALLOW_OUTSIDE_REGIONS>`: Whether or not to disallow placement of the configured limited blocks outside a region.
 
 ## Group Limit
 For group limits, the following extra nodes exist:
