@@ -8,16 +8,19 @@ Insights features the following in-game commands:
   * custom <materials...> **[** insights.scan.custom **]** - Scans the defined chunk radius for a custom materials query.
   * entity **[** insights.scan.entity **]** - Scans the defined chunk radius for entities.
   * tile **[** insights.scan.tile **]** - Scans the defined chunk radius for tiles.​
+  * **--group-by-chunk** (**-c**) - Groups counts per chunk and orders results in descending order (highest count first).
 * **/scanworld**
   * all **[** insights.scanworld.all **]** - Scans all loaded chunks in the world and reports all block distributions.
   * custom <materials...> **[** insights.scanworld.custom **]** - Scans all loaded chunks in the world for a custom materials query.
   * entity **[** insights.scanworld.entity **]** - Scans all loaded chunks in the world for entities.
   * tile **[** insights.scanworld.tile **]** - Scans all loaded chunks in the world for tiles.​
+  * **--group-by-chunk** (**-c**) - Groups counts per chunk and orders results in descending order (highest count first).
 * **/scanregion**
   * all **[** insights.scanregion.all **]** - Scans the region at your current location and reports all block distributions.
   * custom <materials...> **[** insights.scanregion.custom **]** - Scans the region at your current location for a custom materials query.
   * entity **[** insights.scanregion.entity **]** - Scans the region at your current location for entities.
   * tile **[** insights.scanregion.tile **]** - Scans the region at your current location for tiles.​
+  * **--group-by-chunk** (**-c**) - Groups counts per chunk and orders results in descending order (highest count first).
 * **/scancache**
   * all **[** insights.scancache.all **]** - Scans the cached region/chunk at your current location and reports all block distributions.
   * clear **[** insights.scancache.custom **]** - Clears the cache at your current location.
