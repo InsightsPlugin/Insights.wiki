@@ -29,14 +29,30 @@ settings:
       done-color: "&a"
       total-color: "&8"
       separator: " "
+  area-scan-notifications:
+    enabled: true
+    permission: ""
   spigot:
     entity-tracker-interval-ticks: 10
   apply-piston-limits: true
+  pagination-results-per-page: 6
   disabled-listeners:
     - "BlockFromToEvent"
     - "FluidLevelChangeEvent"
     - "SpongeAbsorbEvent"
     - "LeavesDecayEvent"
+  listener-priorities:
+    BlockPlaceEvent: LOWEST
+    HangingPlaceEvent: LOWEST
+    EntityPlaceEvent: LOWEST
+    BlockPistonExtendEvent: LOWEST
+    BlockPistonRetractEvent: LOWEST
+  redstone-update-limiter:
+    enabled: false
+    limit: 50000
+    aggregate-ticks: 10
+    aggregate-size: 30
+    block-outside-region: false
 ```
 
 
@@ -185,6 +201,22 @@ settings:
 
 ***
 
+## settings.area-scan-notifications.enabled
+**Description:** Whether or not to enable area scan notifications (started, queued, completed) when an area is being scanned.
+<br>
+**Values:** Boolean
+<br>
+**Default:** `true`
+
+## settings.area-scan-notifications.permission
+**Description:** The permission required to view area scan notifications (started, queued, completed) when an area is being scanned.
+<br>
+**Values:** String
+<br>
+**Default:** `<EMPTY>`
+
+***
+
 
 ## settings.spigot.entity-tracker-interval-ticks
 **Description:** This setting is only used on spigot servers (paper & forks have proper events to detect this). It configures the interval for which insights will check all entities to detect which ones have been removed for unknown reasons from the world.
@@ -208,14 +240,75 @@ settings:
 ***
 
 
+## settings.pagination-results-per-page
+**Description:** The amount of results displayed per page after scanning.
+<br>
+**Values:** Integer
+<br>
+**Default:** `6`
+
+
+***
+
+
 ## settings.disabled-listeners
 **Description:** This setting allows you to disable arbitrary cache listeners from Insights, ie to prevent lag on very heavily called events. An example of this is to disable fluids, as these events may be called hundreds of times per second on busy servers.
 <br>
 **List Values:** `BlockBurnEvent`, `BlockDispenseEvent`, `BlockExplodeEvent`, `BlockFadeEvent`, `BlockFromToEvent`, `FluidLevelChangeEvent`, `BlockGrowEvent`, `BlockIgniteEvent`, `BlockPistonExtendEvent`, `BlockPistonRetractEvent`, `BlockSpreadEvent`, `EntityBlockFormEvent`, `LeavesDecayEvent`, `SpongeAbsorbEvent`
 <br>
 **Default:** [`BlockFromToEvent`, `FluidLevelChangeEvent`, `SpongeAbsorbEvent`, `LeavesDecayEvent`]
+
+
+***
+
+
+## settings.listener-priorities
+**Description:** This setting allows to configure the event priorities for events where Insights may cancel them if a limit is reached.
 <br>
-**Note:** This setting requires a restart to take effect when changed!
+**Events:** `BlockPlaceEvent`, `HangingPlaceEvent`, `EntityPlaceEvent`, `BlockPistonExtendEvent`, `BlockPistonRetractEvent`
+<br>
+**Values:** `LOWEST`, `LOW`, `NORMAL`, `HIGH`, `HIGHEST`
+<br>
+**Default:** `LOWEST`
+
+
+***
+
+
+## settings.redstone-update-limiter.enabled
+**Description:** Whether or not to enable the redstone update limiter. This limiter works by collecting redstone updates, grouping them per X ticks (configured by `aggregate-ticks`). After Y of these groups have been created (configured by `aggregate-size`), the first group is cleared. Thus if 30 groups exist, and we're currently collecting for the 30th group, group 1 is cleared. After X ticks we're collecting for group 1 again, and group 2 is cleared. The limiter will block redstone updates if the sum of all groups is greater than `limit`.
+<br>
+**Values:** `Boolean`
+<br>
+**Default:** `false`
+
+## settings.redstone-update-limiter.limit
+**Description:** The maximum amount of redstone updates in given chunk / area.
+<br>
+**Values:** `Integer`
+<br>
+**Default:** `50000`
+
+## settings.redstone-update-limiter.aggregate-ticks
+**Description:** The time in ticks in which we should group redstone updates.
+<br>
+**Values:** `Integer`
+<br>
+**Default:** `10`
+
+## settings.redstone-update-limiter.aggregate-size
+**Description:** The amount of groups.
+<br>
+**Values:** `Integer`
+<br>
+**Default:** `30`
+
+## settings.redstone-update-limiter.block-outside-region
+**Description:** Whether or not to block redstone updates outside regions.
+<br>
+**Values:** `Boolean`
+<br>
+**Default:** `false`
 
 
 ***
