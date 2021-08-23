@@ -27,6 +27,9 @@ Insights features the following in-game commands:
   * custom <materials...> **[** insights.scancache.custom **]** - Scans the cached region/chunk at your current location for a custom materials query.
   * entity **[** insights.scancache.entity **]** - Scans the cached region/chunk at your current location for entities.
   * tile **[** insights.scancache.tile **]** - Scans the cached region/chunk at your current location for tiles.​
+* **/tpchunk**
+  * \<world\> \<x\> \<z\> **[** insights.teleportchunk **]** - Teleports you to the middle of the chunk, specified by its coordinates.
+  * **--generate** (**-g**) - Generates the chunk if it has not yet been generated.
 
 # Permissions
 Next to the command and limit permissions (can be configured per limit in their [yaml file](https://github.com/InsightsPlugin/Insights/wiki/Limit-Configuration)), Insights has the following permissions:
