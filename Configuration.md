@@ -152,7 +152,7 @@ settings:
 ## settings.notification.bossbar.flags
 **Description:** This list allows you to configure any flags you may want to give to the bossbar, while it is being displayed.
 <br>
-**List Values:** `DARKEN_SKY`, `PLAY_BOSS_MUSIC`, `CREATE_FOG`
+**List Values:** `DARKEN_SCREEN`, `PLAY_BOSS_MUSIC`, `CREATE_WORLD_FOG`
 <br>
 **Default:** `[]`
 
