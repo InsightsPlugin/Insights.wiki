@@ -20,7 +20,7 @@ settings:
     type: "BOSSBAR"
     bossbar:
       color: "BLUE"
-      style: "SEGMENTED_10"
+      style: "NOTCHED_10"
       flags: []
       duration-ticks: 60
     actionbar:
@@ -138,16 +138,16 @@ settings:
 ## settings.notification.bossbar.color
 **Description:** This represents the color of the bossbar. 
 <br>
-**Values:** `BLUE`, `GREEN`, `PINK`, `PURPLE`, `RED`, `WHITE`, `YELLOW`
+**Values:** `PINK`, `BLUE`, `RED`, `GREEN`, `YELLOW`, `PURPLE`, `WHITE`
 <br>
 **Default:** `BLUE`
 
 ## settings.notification.bossbar.style
 **Description:** This represents the style (amount of segments) of the bossbar.
 <br>
-**Values:** `SOLID`, `SEGMENTED_6`, `SEGMENTED_10`, `SEGMENTED_12`, `SEGMENTED_20`
+**Values:** `PROGRESS`, `NOTCHED_6`, `NOTCHED_10`, `NOTCHED_12`, `NOTCHED_20`
 <br>
-**Default:** `SEGMENTED_10`
+**Default:** `NOTCHED_10`
 
 ## settings.notification.bossbar.flags
 **Description:** This list allows you to configure any flags you may want to give to the bossbar, while it is being displayed.
